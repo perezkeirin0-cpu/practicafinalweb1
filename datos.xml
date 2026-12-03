@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalog.xsl"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <juego id="j1">
+    <titulo>Grand Theft Auto VI</titulo>
+    <plataforma>PlayStation 5</plataforma>
+    <genero>Acción</genero>
+    <clasificacion>M</clasificacion>
+    <stock>15</stock>
+    <precio moneda="DOP">4500.00</precio>
+    <descripcion>Mundo abierto ambientado en Vice City, de Rockstar Games.</descripcion>
+  </juego>
+  <juego id="j2">
+    <titulo>Call of Duty: Black Ops 7</titulo>
+    <plataforma>Xbox Series X|S</plataforma>
+    <genero>Shooter</genero>
+    <clasificacion>M</clasificacion>
+    <stock>22</stock>
+    <precio moneda="DOP">3900.00</precio>
+    <descripcion>Campaña, multijugador y modo Zombies.</descripcion>
+  </juego>
+  <juego id="j3">
+    <titulo>Super Mario Bros. Wonder</titulo>
+    <plataforma>Nintendo Switch</plataforma>
+    <genero>Plataformas</genero>
+    <clasificacion>E</clasificacion>
+    <stock>30</stock>
+    <precio moneda="DOP">3300.00</precio>
+    <descripcion>Aventura de plataformas 2D con Mario y sus amigos.</descripcion>
+  </juego>
+  <juego id="j4">
+    <titulo>Mario Kart World</titulo>
+    <plataforma>Nintendo Switch 2</plataforma>
+    <genero>Carreras</genero>
+    <clasificacion>E</clasificacion>
+    <stock>18</stock>
+    <precio moneda="DOP">4200.00</precio>
+    <descripcion>Carreras de karts con pistas conectadas y hasta 24 jugadores.</descripcion>
+  </juego>
+  <juego id="j5">
+    <titulo>MLB The Show 26</titulo>
+    <plataforma>PlayStation 5</plataforma>
+    <genero>Deportes</genero>
+    <clasificacion>E</clasificacion>
+    <stock>20</stock>
+    <precio moneda="DOP">3500.00</precio>
+    <descripcion>Béisbol de Grandes Ligas con modos Road to the Show y Diamond Dynasty.</descripcion>
+  </juego>
+  <juego id="j6">
+    <titulo>NBA 2K27</titulo>
+    <plataforma>PlayStation 5</plataforma>
+    <genero>Deportes</genero>
+    <clasificacion>E</clasificacion>
+    <stock>25</stock>
+    <precio moneda="DOP">3600.00</precio>
+    <descripcion>Baloncesto de la NBA con MyCareer y MyTeam.</descripcion>
+  </juego>
+  <juego id="j7">
+    <titulo>EA Sports FC 26</titulo>
+    <plataforma>PC</plataforma>
+    <genero>Deportes</genero>
+    <clasificacion>E</clasificacion>
+    <stock>16</stock>
+    <precio moneda="DOP">3400.00</precio>
+    <descripcion>Fútbol con licencias de ligas y clubes de todo el mundo.</descripcion>
+  </juego>
+</catalogo>
